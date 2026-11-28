@@ -28,9 +28,7 @@ The most active class-wide list today is the San Francisco fleet's Google Group,
 
 ## Local Fleet Contacts
 
-Most active racing happens at the fleet level. Fleets maintain their own email lists, Google Groups, or WhatsApp chats for organizing local practice and racing — for example, Fleet 67 in Chicago can be reached at v15fleet67@gmail.com.
-
-**For current fleet contacts, use the [Clubs & Fleets](/articles/clubs) page** — it lists each club's website, fleet contact, and verified activity status, and is kept in sync with our latest fleet research.
+Most active racing happens at the fleet level, where fleets organize through their own email lists, Google Groups, or chats. **For current fleet contacts, use the [Clubs & Fleets](/articles/clubs) page** — it lists each club's website, contact, and verified activity status.
 
 ## Social Media
 
