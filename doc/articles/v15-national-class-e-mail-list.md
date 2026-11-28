@@ -1,6 +1,6 @@
 ---
 title: Stay Connected
-description: How to keep in touch with the Vanguard 15 community, including forums and fleet lists.
+description: How to keep in touch with the Vanguard 15 community, including the class mailing list and fleet contacts.
 source_url: https://web.archive.org/web/20100707015324/http://www.v15.org/email/index.html
 ---
 
@@ -12,13 +12,6 @@ Communication is the lifeblood of any one-design class. While the methods have e
 
 > [!NOTE]
 > **Historical Note:** Long-time V15 sailors may remember the "Topica" email list. This list is no longer active. Please use the resources below to connect with the class today.
-
-## Online Forums
-
-For technical questions, boat sales, and general discussion, the following forums are active hubs for V15 sailors:
-
-*   **[Sailboat Owners V15 Forum](https://forums.sailboatowners.com/forums/vanguard-15.123/)**: A dedicated section for Vanguard 15 specific discussions.
-*   **[Sailing Anarchy Dinghy Anarchy](https://forums.sailinganarchy.com/forums/dinghy-anarchy.1/)**: While not V15-exclusive, this is a high-traffic forum where V15 topics often appear. Search for "Vanguard 15" or "V15".
 
 ## Class Mailing List
 
