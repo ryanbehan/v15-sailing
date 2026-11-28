@@ -10,14 +10,9 @@ source_url: https://web.archive.org/web/20100707015324/http://www.v15.org/email/
 
 Communication is the lifeblood of any one-design class. While the methods have evolved over the years, the need to share tuning tips, regatta schedules, and stories remains the same.
 
-> [!NOTE]
-> **Historical Note:** Long-time V15 sailors may remember the "Topica" email list. This list is no longer active. Please use the resources below to connect with the class today.
+## Fleet Mailing Lists
 
-## Class Mailing List
-
-The most active class-wide list today is the San Francisco fleet's Google Group, which functions as the de facto national V15 list — regatta announcements, boats for sale, and crew-finding all run through it:
-
-*   **SF_V15_Fleet Google Group:** [vanguard15@googlegroups.com](mailto:vanguard15@googlegroups.com) — post by email, or [join the group](https://groups.google.com/g/vanguard15) to read the archive.
+The V15 community currently organizes at the fleet level rather than through a single national list. As an example, San Francisco's Fleet 53 runs an active Google Group — **SF_V15_Fleet** at [vanguard15@googlegroups.com](mailto:vanguard15@googlegroups.com) — for Bay Area regatta announcements, boats for sale, and crew-finding.
 
 ## Local Fleet Contacts
 
