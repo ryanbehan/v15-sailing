@@ -7,9 +7,6 @@ description: Vanguard 15 fleets and clubs across the country. Clubs marked activ
 
 Connect with the V15 community at these clubs and fleets. All of these are real sailing organizations with a history of V15 activity — but V15 fleets come and go, and some may have scaled back or disbanded. Clubs marked **Active** have confirmed current V15 sailing as of November 2026; for the others, check with the club before planning a visit.
 
-## National Class Association
-*   **Facebook:** [Vanguard 15 Facebook](https://www.facebook.com/Vanguard15/)
-
 ## East Coast
 ### Connetquot River Dinghy Club
 *   **Status:** Active — confirmed by the community.

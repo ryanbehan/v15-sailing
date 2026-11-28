@@ -16,8 +16,6 @@ export async function getStaticProps() {
     const body = rest.join('\n').trim();
     return { title, body };
   }).sort((a, b) => {
-    if (a.title === 'National Class Association') return -1;
-    if (b.title === 'National Class Association') return 1;
     return a.title.localeCompare(b.title, 'en');
   });
   return { props: { clubs } };

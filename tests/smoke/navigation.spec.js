@@ -14,11 +14,9 @@ const routes = [
 test('clubs lists regions alphabetically and distinguishes confirmed active clubs', async ({ page }) => {
   await page.goto('/articles/clubs/');
   const regions = page.getByRole('heading', { level: 2 });
-  await expect(regions).toHaveText(['National Class Association', 'East Coast', 'Midwest & South', 'West Coast']);
+  await expect(regions).toHaveText(['East Coast', 'Midwest & South', 'West Coast']);
   const west = page.getByRole('heading', { name: 'West Coast', exact: true }).locator('..');
   await expect(west.getByRole('link', { name: 'PNW V15 list', exact: true })).toHaveAttribute('href', 'http://myfleet.org/mailman/listinfo/pnw-v15');
-  const national = page.getByRole('heading', { name: 'National Class Association', exact: true }).locator('..');
-  await expect(national).not.toContainText('Pacific Northwest Fleet 69');
   await expect(page.getByText('Club activity verification', { exact: true })).toBeVisible();
   for (const club of ['Connetquot River Dinghy Club', 'Alameda Community Sailing Center']) {
     const heading = page.getByRole('heading', { name: club, exact: true });
