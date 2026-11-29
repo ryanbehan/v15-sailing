@@ -42,12 +42,12 @@ export default function Home({ articles }) {
       <div className="bg-ink text-white">
         <section className="relative overflow-hidden border-b-4 border-signal">
           <img
-            src="/images/fleet53/hiking-upwind.jpg"
-            alt="Vanguard 15 crew hiking hard upwind"
+            src="/images/fleet53/fleet-lineup.jpg"
+            alt="Vanguard 15 fleet lined up before a race"
             fetchpriority="high"
             loading="eager"
             decoding="async"
-            className="absolute inset-0 w-full h-full object-cover object-right"
+            className="absolute inset-0 w-full h-full object-cover object-center"
           />
           <div className="absolute inset-0 race-hero-shade" />
           <div className="relative z-10 max-w-6xl mx-auto px-6 pt-24 pb-16 md:pt-32 md:pb-24">
