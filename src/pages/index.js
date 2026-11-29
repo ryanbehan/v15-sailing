@@ -1,6 +1,7 @@
 import Seo from '../components/Seo';
 import SectionHeading from '../components/SectionHeading';
 import Link from 'next/link';
+import { useEffect, useState } from 'react';
 import { getArticles } from '../lib/content';
 
 const sections = [
@@ -31,7 +32,21 @@ const sections = [
   },
 ];
 
+const HERO_IMAGES = [
+  { src: '/images/fleet53/fleet-lineup.jpg', alt: 'Vanguard 15 fleet lined up before a race' },
+  { src: '/images/crdc/fleet-upwind.jpg', alt: 'CRDC fleet hiking upwind at a mark rounding' },
+  { src: '/images/fleet53/fleet-start.jpg', alt: 'Vanguard 15 fleet spread across the start line' },
+  { src: '/images/crdc/crdc-fleet.jpg', alt: 'CRDC fleet sailing on the Connetquot River' },
+  { src: '/images/fleet53/bay-bridge-fleet.jpg', alt: 'Spinnakers flying on San Francisco Bay' },
+  { src: '/images/crdc/race-line.jpg', alt: 'Vanguard 15s racing on the Connetquot River' },
+];
+
 export default function Home({ articles }) {
+  const [hero, setHero] = useState(HERO_IMAGES[0]);
+  useEffect(() => {
+    const dayOfYear = Math.floor((Date.now() - new Date(new Date().getFullYear(), 0, 0)) / 86400000);
+    setHero(HERO_IMAGES[dayOfYear % HERO_IMAGES.length]);
+  }, []);
   return (
     <>
       <Seo
@@ -42,8 +57,8 @@ export default function Home({ articles }) {
       <div className="bg-ink text-white">
         <section className="relative overflow-hidden border-b-4 border-signal">
           <img
-            src="/images/fleet53/fleet-lineup.jpg"
-            alt="Vanguard 15 fleet lined up before a race"
+            src={hero.src}
+            alt={hero.alt}
             fetchpriority="high"
             loading="eager"
             decoding="async"
