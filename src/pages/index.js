@@ -39,6 +39,7 @@ const HERO_IMAGES = [
   { src: '/images/crdc/crdc-fleet.jpg', alt: 'CRDC fleet sailing on the Connetquot River' },
   { src: '/images/fleet53/bay-bridge-fleet.jpg', alt: 'Spinnakers flying on San Francisco Bay' },
   { src: '/images/crdc/race-line.jpg', alt: 'Vanguard 15s racing on the Connetquot River' },
+  { src: '/images/crdc/river-racing.jpg', alt: 'CRDC fleet racing upwind on the Connetquot River' },
 ];
 
 export default function Home({ articles }) {
