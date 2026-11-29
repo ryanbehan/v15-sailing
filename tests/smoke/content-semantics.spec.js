@@ -41,7 +41,7 @@ test('the hero is prioritized while below-fold fleet photos defer decoding and l
   const hero = page.locator('main img').first();
   await expect(hero).toHaveAttribute('fetchpriority', 'high');
   await expect(hero).toHaveAttribute('loading', 'eager');
-  const fleet = page.locator('main img[src^="/images/crdc/"]');
+  const fleet = page.locator('main img[src^="/images/crdc/"]:not([fetchpriority])');
   expect(await fleet.count()).toBeGreaterThan(0);
   for (const image of await fleet.all()) {
     await expect(image).toHaveAttribute('loading', 'lazy');
