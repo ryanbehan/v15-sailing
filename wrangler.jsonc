@@ -10,6 +10,7 @@
     "not_found_handling": "404-page"
   },
   "preview_urls": true,
+  "previews": {},
   "workers_dev": true,
   "observability": {
     "enabled": true,
