@@ -48,6 +48,7 @@ Connect with the V15 community at these clubs and fleets. All of these are real 
 *   **Location:** Nashville, TN
 *   **Website:** [ppyc.clubexpress.com](https://ppyc.clubexpress.com/)
 *   Hosted the 2014 V15 Nationals.
+*   Nashville Fleet 77 races out of both Percy Priest Yacht Club and Harbor Island Yacht Club.
 
 ### Lake Norman Yacht Club
 *   **Status:** Recently active — hosted the 2023 V15 Nationals; an 8-boat V15 class was reported at the 2025 Board Bash; 2026 events still list the class.
@@ -59,7 +60,10 @@ Connect with the V15 community at these clubs and fleets. All of these are real 
 *   **Status:** Active — V15 listed on the club site and in the 2026 spring and fall dinghy series; hosted the 2021 V15 Nationals.
 *   **Location:** Old Hickory, TN
 *   **Website:** [hiyc.org](https://www.hiyc.org)
+*   **Fleet page:** [Vanguard 15 Fleet 77](https://hiyc.org/vanguard-15s)
 *   **Contact:** racing@hiyc.org
+*   Nashville Fleet 77 races out of both Harbor Island Yacht Club and Percy Priest Yacht Club.
+*   Regular regattas: OL Shultz Dinghy Regatta (late April) and McDougall Dinghy Regatta (mid October); exact dates TBA on the club calendar.
 
 ## West Coast
 ### Vanguard 15 Fleet 53 — San Francisco Bay
