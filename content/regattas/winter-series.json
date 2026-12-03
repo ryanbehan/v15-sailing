@@ -1,10 +1,11 @@
 {
   "name": "Winter Series",
-  "date": "Select Sundays, January–March",
-  "seasonEnd": "2026-03-31",
+  "date": "January 11 and January 25, 2026",
+  "seasonEnd": "2026-01-25",
   "location": "Alameda Community Sailing Center, Alameda, CA",
   "host": "Alameda Community Sailing Center",
   "hostUrl": "https://www.sailalameda.org",
   "url": "https://vanguard15.org/schedule/",
-  "verifiedOn": "2026-11-25"
+  "notes": "Winter Series 3 and 4 were listed on the 2026 Fleet 53 calendar with boat signups. No later 2026 or 2027 winter-series dates were posted.",
+  "verifiedOn": "2026-12-02"
 }

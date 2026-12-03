@@ -1,9 +1,12 @@
 {
   "name": "Fleet 67 Fall Frostbiting",
-  "date": "Saturdays, September–Thanksgiving",
+  "date": "October 3–November 14, 2026",
+  "seasonEnd": "2026-11-14",
   "location": "Chicago Corinthian Yacht Club, Chicago, IL",
   "host": "Chicago Corinthian Yacht Club",
-  "hostUrl": "https://www.corinthian.org",
-  "verifiedOn": "2026-11-25",
-  "unconfirmed": "Event page no longer resolves; current-season details unconfirmed"
+  "hostUrl": "https://www.corinthian.org/content.aspx?club_id=845458&module_id=525336&page_id=22",
+  "url": "https://racing.corinthian.org/regattas/Fall_Frostbite/2026/",
+  "contact": "v15fleet67@gmail.com",
+  "notes": "Vanguard boats, including Fleet 67, are listed on the official 2026 Fall Frostbite page.",
+  "verifiedOn": "2026-12-02"
 }

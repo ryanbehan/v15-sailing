@@ -79,10 +79,10 @@ export default function Regattas({ current, pending, past }) {
 
         <section className="mb-12">
           <SectionHeading className="text-xl font-bold uppercase tracking-wide mb-2">Awaiting Confirmation</SectionHeading>
-          <p className="mb-5 text-sm text-white/50">These listings do not yet have verified current-season details.</p>
+          <p className="mb-5 text-sm text-white/50">These listings are pending verification and do not yet have confirmed current-season details.</p>
           <ul className="divide-y divide-white/10 border-y border-white/10">
             {pending.map((r) => (
-              <RegattaRow key={r.url || r.name} r={r} meta={r.unconfirmed || 'Current-season details unconfirmed'} />
+              <RegattaRow key={r.url || r.name} r={r} meta={r.unconfirmed || 'Pending verification'} />
             ))}
           </ul>
         </section>
@@ -94,7 +94,11 @@ export default function Regattas({ current, pending, past }) {
               <p className="font-mono text-xs uppercase tracking-[0.3em] text-signal mb-2">{year}</p>
               <ul className="divide-y divide-white/10 border-y border-white/10">
                 {items.map((r) => (
-                  <RegattaRow key={r.url || r.name} r={r} meta={r.verifiedOn ? `Listing verified ${r.verifiedOn}` : null} />
+                  <RegattaRow
+                    key={r.url || r.name}
+                    r={r}
+                    meta={r.unconfirmed || (r.verifiedOn ? `Listing verified ${r.verifiedOn}` : null)}
+                  />
                 ))}
               </ul>
             </div>
