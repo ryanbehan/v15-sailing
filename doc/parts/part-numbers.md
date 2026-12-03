@@ -44,17 +44,17 @@ This catalog lists part numbers and descriptions for the Vanguard 15, based on t
 ## Blades (Rudder & Daggerboard)
 *   **85159**: Complete V15 Rudder
 *   **85035**: Complete Daggerboard
-*   **85117**: Daggerboard Blade Only
+*   **85117**: Rudder Blade Only (FJ/V15)
 *   **85211**: Rigged V15 Tiller
 *   **85212**: Unrigged Tiller (no extension, no hardware)
 *   **85265**: Gudgeon Bushing
 
 ## Recommended Vendors
 *   **[West Coast Sailing](https://westcoastsailing.net/parts/vanguard-15-sailboat-parts)**: Extensive inventory of V15 parts, sails, and rigging.
-*   **[Colie Sails](https://coliesail.com/search?q=vanguard+15)**: Specialized V15 parts and expert advice.
-*   **[Intensity Sails](https://www.intensitysails.com/vanguard-15)**: Cost-effective parts and foils.
-*   **[North Sails](https://www.northsails.com/pages/one-design)**: Official class sails.
-*   **[Vela Sailing Supply](https://www.velasailingsupply.com/)**: General hardware.
+*   **[Colie Sails](https://coliesail.com/covers/vanguard-15.html)**: V15 covers, shroud, masthead and small fittings.
+*   **[Intensity Sails](https://www.intensitysails.com/frprublforcf.html)**: FRP rudder blade for the CFJ and V15.
+*   **[North Sails](https://www.northsails.com/en-us/products/vanguard-15-mainsail)**: Class sails.
+*   **[Parts finder](/parts/catalog/)**: Every vendor we know for each part.
 
 > [!TIP]
 > Use these part numbers when searching online or asking vendors for specific replacements. Even if the original part is out of stock, the number can help identify compatible modern alternatives.

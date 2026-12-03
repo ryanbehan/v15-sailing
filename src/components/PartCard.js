@@ -10,7 +10,9 @@ export default function PartCard({ part }) {
             <div className="flex flex-wrap gap-3 justify-between items-start mb-4">
                 <div>
                     <SectionHeading as="h3" anchor={`part-${part.id}`} className="text-xl font-bold uppercase tracking-wide text-white">{part.name}</SectionHeading>
-                    <span className="font-mono text-xs text-white/60">ID: {part.id}</span>
+                    {/^\d+$/.test(part.id) && (
+                        <span className="font-mono text-xs text-white/60">Part #: {part.id}</span>
+                    )}
                 </div>
                 <span className="px-3 py-1 border border-signal text-signal font-mono text-[10px] uppercase tracking-[0.2em]">
                     {part.category}

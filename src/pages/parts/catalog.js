@@ -12,6 +12,7 @@ export default function PartsCatalog() {
     const filteredParts = partsData.filter(part => {
         const matchesSearch = part.name.toLowerCase().includes(searchTerm.toLowerCase()) ||
             part.id.includes(searchTerm) ||
+            part.vendors.some(v => v.name.toLowerCase().includes(searchTerm.toLowerCase())) ||
             part.description.toLowerCase().includes(searchTerm.toLowerCase());
         const matchesCategory = selectedCategory === 'All' || part.category === selectedCategory;
         return matchesSearch && matchesCategory;
@@ -31,7 +32,10 @@ export default function PartsCatalog() {
                     <p className="font-mono text-xs uppercase tracking-[0.3em] text-signal mb-4">Tool / Parts Finder</p>
                     <h1 className="text-4xl font-black uppercase tracking-tight mb-4">Vanguard 15 Parts Finder</h1>
                     <p className="text-xl text-white/60 max-w-2xl mx-auto font-light">
-                        Find the exact part you need and compare options from trusted vendors.
+                        Find the exact part you need and compare every vendor we know carries it.
+                    </p>
+                    <p className="text-sm text-white/50 max-w-2xl mx-auto mt-4">
+                        The Vanguard 15 is out of production, so stock changes and some original parts are no longer sold. Links go straight to each vendor&apos;s V15 page where one exists. Check availability with the vendor before ordering. These are plain links; V-15 Sailing earns nothing from them.
                     </p>
                 </div>
 
@@ -43,7 +47,7 @@ export default function PartsCatalog() {
                                 <input
                                     type="text"
                                     id="search"
-                                    placeholder="Search by name, ID, or description..."
+                                    placeholder="Search by name, part number, or description..."
                                     className="w-full pl-10 pr-4 py-2 bg-ink border border-white/15 text-white placeholder-white/60 font-mono text-sm focus:outline-none focus:border-signal"
                                     value={searchTerm}
                                     onChange={(e) => setSearchTerm(e.target.value)}

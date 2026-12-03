@@ -3,11 +3,11 @@
     "id": "94900",
     "name": "Mainsail",
     "category": "Sails",
-    "description": "Class legal Vanguard 15 mainsail. Includes battens and sail bag.",
+    "description": "Class-legal Vanguard 15 mainsail. North Sails states its V15 sails use the only design the class allows. Listing includes full and leech battens, sail numbers, insignia and roll bag.",
     "vendors": [
       {
-        "name": "North Sails",
-        "url": "https://northsails.com/products/vanguard-15-mainsail"
+        "name": "North Sails – Vanguard 15 Mainsail",
+        "url": "https://www.northsails.com/en-us/products/vanguard-15-mainsail"
       }
     ]
   },
@@ -15,35 +15,67 @@
     "id": "94901",
     "name": "Jib",
     "category": "Sails",
-    "description": "Class legal Vanguard 15 jib.",
+    "description": "Class-legal Vanguard 15 jib from North Sails, the class sailmaker.",
     "vendors": [
       {
-        "name": "North Sails",
-        "url": "https://www.northsails.com/pages/one-design"
+        "name": "North Sails – Vanguard 15 Jib",
+        "url": "https://www.northsails.com/en-us/products/vanguard-15-jib"
+      }
+    ]
+  },
+  {
+    "id": "85117",
+    "name": "Rudder Blade (blade only)",
+    "category": "Blades",
+    "description": "FRP rudder blade. Intensity's blade is made for the CFJ and is also used on the V15.",
+    "vendors": [
+      {
+        "name": "Intensity Sails – FRP Rudder Blade for CFJ & V15",
+        "url": "https://www.intensitysails.com/frprublforcf.html"
       }
     ]
   },
   {
     "id": "85159",
-    "name": "Rudder Blade",
+    "name": "Complete Rudder (rigged)",
     "category": "Blades",
-    "description": "Fiberglass rudder blade for Vanguard 15.",
+    "description": "No vendor was found listing the complete V15 rudder online. West Coast Sailing says some LaserPerformance-only parts are unavailable, so ask before buying. The blade alone is available (85117).",
     "vendors": [
       {
-        "name": "Intensity Sails",
-        "url": "https://www.intensitysails.com/vanguard-15"
+        "name": "West Coast Sailing – V15 parts (ask support about availability)",
+        "url": "https://westcoastsailing.net/parts/vanguard-15-sailboat-parts"
+      },
+      {
+        "name": "Sail22 – concierge sourcing (email or call)",
+        "url": "https://www.sail22.com/contact"
       }
     ]
   },
   {
     "id": "85035",
-    "name": "Daggerboard",
+    "name": "Complete Daggerboard (rigged)",
     "category": "Blades",
-    "description": "Fiberglass daggerboard for Vanguard 15.",
+    "description": "No vendor was found listing a V15 daggerboard online. Ask these sources, or look for a used one.",
     "vendors": [
       {
-        "name": "Intensity Sails",
-        "url": "https://www.intensitysails.com/vanguard-15"
+        "name": "West Coast Sailing – V15 parts (ask support about availability)",
+        "url": "https://westcoastsailing.net/parts/vanguard-15-sailboat-parts"
+      },
+      {
+        "name": "Sail22 – concierge sourcing (email or call)",
+        "url": "https://www.sail22.com/contact"
+      }
+    ]
+  },
+  {
+    "id": "85245",
+    "name": "Tiller Universal Joint (Omniflex)",
+    "category": "Blades",
+    "description": "Universal joint for the tiller extension.",
+    "vendors": [
+      {
+        "name": "West Coast Sailing – Omniflex Tiller Joint Universal",
+        "url": "https://westcoastsailing.net/omniflex-tiller-joint-universal/"
       }
     ]
   },
@@ -51,47 +83,151 @@
     "id": "90692",
     "name": "Shroud",
     "category": "Spars",
-    "description": "Stainless steel shroud for Vanguard 15.",
+    "description": "Stainless wire shroud (side stay) for the Vanguard 15.",
     "vendors": [
       {
-        "name": "Colie Sails",
-        "url": "https://coliesail.com/search?q=vanguard+15"
-      },
-      {
-        "name": "West Coast Sailing",
+        "name": "West Coast Sailing – V15 Shroud (Pin Shroud Adjusters)",
         "url": "https://westcoastsailing.net/v15-shroud-pin-shroud-adjusters-vg15200/"
-      }
-    ]
-  },
-  {
-    "id": "91166",
-    "name": "Fast Pin",
-    "category": "Hardware",
-    "description": "Fast pin for mainsail tack or other fittings.",
-    "vendors": [
-      {
-        "name": "Colie Sails",
-        "url": "https://coliesail.com/search?q=vanguard+15"
       },
       {
-        "name": "West Coast Sailing",
-        "url": "https://westcoastsailing.net/boom-tack-fast-pin-420-fj-v15/"
+        "name": "Colie Sails – Vanguard 15 Shroud",
+        "url": "https://coliesail.com/products/vanguard-15-shroud"
       }
     ]
   },
   {
-    "id": "83029",
-    "name": "Mast Sleeve",
+    "id": "90205",
+    "name": "Forestay",
     "category": "Spars",
-    "description": "Protective sleeve for the mast.",
+    "description": "Forestay wire for Vanguard and LaserPerformance V15s, 3/32 inch stainless.",
     "vendors": [
       {
-        "name": "Colie Sails",
-        "url": "https://coliesail.com/search?q=vanguard+15"
+        "name": "West Coast Sailing – V15 Forestay",
+        "url": "https://westcoastsailing.net/v15-forestay/"
+      }
+    ]
+  },
+  {
+    "id": "90549",
+    "name": "Masthead Assembly",
+    "category": "Spars",
+    "description": "Masthead fitting with sheaves for the main halyard.",
+    "vendors": [
+      {
+        "name": "West Coast Sailing – Masthead Assembly C420/FJ/V15",
+        "url": "https://westcoastsailing.net/masthead-assembly-420-fj-v15/"
       },
       {
-        "name": "Kinder Industries",
-        "url": "https://www.kinderindustries.com/product/v15-mast-condom/"
+        "name": "Colie Sails – Vanguard 15 Masthead Assembly",
+        "url": "https://coliesail.com/vanguard-15-masthead-assembly.html"
+      }
+    ]
+  },
+  {
+    "id": "90578",
+    "name": "Masthead Sheave",
+    "category": "Spars",
+    "description": "Replacement sheave for the masthead.",
+    "vendors": [
+      {
+        "name": "West Coast Sailing – Masthead Sheave",
+        "url": "https://westcoastsailing.net/masthead-sheave-1/"
+      }
+    ]
+  },
+  {
+    "id": "90490",
+    "name": "Gooseneck Assembly",
+    "category": "Spars",
+    "description": "Complete gooseneck joining boom to mast (shared with 420 and FJ).",
+    "vendors": [
+      {
+        "name": "West Coast Sailing – Gooseneck Assembly (LP/ZIM)",
+        "url": "https://westcoastsailing.net/gooseneck-assembly-lp-zim/"
+      }
+    ]
+  },
+  {
+    "id": "91052",
+    "name": "Gooseneck U Bracket (boom end)",
+    "category": "Spars",
+    "description": "Boom-end bracket of the gooseneck; fits Club 420, FJ and V15.",
+    "vendors": [
+      {
+        "name": "West Coast Sailing – Gooseneck U Bracket C420/FJ/V15",
+        "url": "https://westcoastsailing.net/gooseneck-u-bracket-420-fj-v15/"
+      }
+    ]
+  },
+  {
+    "id": "90491",
+    "name": "Gooseneck Bracket (mast end)",
+    "category": "Spars",
+    "description": "Mast-end bracket of the gooseneck; original equipment on 420, FJ and V15.",
+    "vendors": [
+      {
+        "name": "West Coast Sailing – Gooseneck Bracket (LP/ZIM)",
+        "url": "https://westcoastsailing.net/gooseneck-bracket-lp-zim/"
+      }
+    ]
+  },
+  {
+    "id": "90498",
+    "name": "Gooseneck Universal",
+    "category": "Spars",
+    "description": "Connects the boom-end and mast-end gooseneck fittings.",
+    "vendors": [
+      {
+        "name": "West Coast Sailing – Gooseneck Universal 420/FJ/V15",
+        "url": "https://westcoastsailing.net/gooseneck-universal-420-fj-v15/"
+      }
+    ]
+  },
+  {
+    "id": "90510",
+    "name": "Hounds Assembly",
+    "category": "Spars",
+    "description": "Shroud and jib halyard block attachment at the mast, with tangs.",
+    "vendors": [
+      {
+        "name": "West Coast Sailing – Hounds Assembly C420/FJ/V15",
+        "url": "https://westcoastsailing.net/hounds-assembly-420-fj-v15/"
+      }
+    ]
+  },
+  {
+    "id": "90420",
+    "name": "Hounds Bracket",
+    "category": "Spars",
+    "description": "Hounds bracket for the mast.",
+    "vendors": [
+      {
+        "name": "West Coast Sailing – Hounds Bracket 420/FJ/V15",
+        "url": "https://westcoastsailing.net/hounds-bracket-420-fj-v15/"
+      }
+    ]
+  },
+  {
+    "id": "90003",
+    "name": "Spreader Bracket",
+    "category": "Spars",
+    "description": "Attaches the spreaders to the mast.",
+    "vendors": [
+      {
+        "name": "West Coast Sailing – Spreader Bracket C420/FJ/V15 (LP/ZIM)",
+        "url": "https://westcoastsailing.net/spreader-bracket-420-FJ-V15/"
+      }
+    ]
+  },
+  {
+    "id": "90559",
+    "name": "Mast Heel Plug",
+    "category": "Spars",
+    "description": "Plug at the base of the mast that mates with the mast step.",
+    "vendors": [
+      {
+        "name": "West Coast Sailing – Mast Heel Plug C420/FJ/V15",
+        "url": "https://westcoastsailing.net/mast-heel-plug-420-fj-v15/"
       }
     ]
   },
@@ -99,23 +235,103 @@
     "id": "90404",
     "name": "Boom Bail",
     "category": "Spars",
-    "description": "Heavy duty boom bail.",
+    "description": "Heavy duty bail on the boom for blocks and the vang.",
     "vendors": [
       {
-        "name": "West Coast Sailing",
+        "name": "West Coast Sailing – Boom Bail C420/FJ/V15 (LP/ZIM)",
         "url": "https://westcoastsailing.net/boom-bail-420-fj-v15-lp-zim/"
       }
     ]
   },
   {
-    "id": "81060",
-    "name": "Main Sheet",
-    "category": "Running Rigging",
-    "description": "Main sheet line for Vanguard 15.",
+    "id": "90406",
+    "name": "Vang Bail",
+    "category": "Spars",
+    "description": "Mast attachment point for the lower vang block (1/4 inch round).",
     "vendors": [
       {
-        "name": "West Coast Sailing",
-        "url": "https://westcoastsailing.net/v15-main-sheet-w-tails-vg15300/"
+        "name": "West Coast Sailing – Vang Bail",
+        "url": "https://westcoastsailing.net/vang-bail/"
+      }
+    ]
+  },
+  {
+    "id": "90605",
+    "name": "Vang Assembly (3:1)",
+    "category": "Spars",
+    "description": "3:1 vang assembly used on the C420, FJ and V15.",
+    "vendors": [
+      {
+        "name": "West Coast Sailing – C420/FJ/V15 Vang Assembly (3:1)",
+        "url": "https://westcoastsailing.net/c420-fj-v15-vang-assembly-3-1/"
+      }
+    ]
+  },
+  {
+    "id": "83029",
+    "name": "Mast Sleeve",
+    "category": "Spars",
+    "description": "Sleeve that keeps jib sheets from snagging on the mast and halyard cleats.",
+    "vendors": [
+      {
+        "name": "Colie Sails – V15 Mast Sleeve",
+        "url": "https://coliesail.com/products/v15-mast-sleeve"
+      },
+      {
+        "name": "Kinder Industries – Vanguard 15 Mast Sleeve",
+        "url": "https://www.kinderindustries.com/product/v15-mast-condom/"
+      }
+    ]
+  },
+  {
+    "id": "kenyon-b-boom",
+    "name": "Boom Tube (Kenyon B-section)",
+    "category": "Spars",
+    "description": "Rig-Rite lists the Vanguard 15 among the boats that use its Kenyon B-section boom tube and boom kits. Confirm dimensions against your boom before ordering.",
+    "vendors": [
+      {
+        "name": "Rig-Rite – Kenyon B-Section Boom",
+        "url": "https://www.rigrite.com/Spars/Kenyon_Spars/B-boom.php"
+      }
+    ]
+  },
+  {
+    "id": "90659",
+    "name": "Boom Tack Fast Pin",
+    "category": "Hardware",
+    "description": "1/4 inch fast pin that attaches the mainsail tack to the boom.",
+    "vendors": [
+      {
+        "name": "West Coast Sailing – Boom Tack Fast Pin (C420/FJ/V15)",
+        "url": "https://westcoastsailing.net/boom-tack-fast-pin-420-fj-v15/"
+      },
+      {
+        "name": "Colie Sails – Fast Pin for Tack of V15 Mainsail",
+        "url": "https://coliesail.com/fast-pin-for-tack-of-v15-mainsail-1-4.html"
+      }
+    ]
+  },
+  {
+    "id": "90555",
+    "name": "Gooseneck Fast Pin with Lanyard",
+    "category": "Hardware",
+    "description": "Fast pin with lanyard for the gooseneck.",
+    "vendors": [
+      {
+        "name": "West Coast Sailing – Gooseneck Fast Pin w/ Lanyard 420/FJ/V-15",
+        "url": "https://westcoastsailing.net/gooseneck-fast-pin-w-lanyard-420-fj-v-15/"
+      }
+    ]
+  },
+  {
+    "id": "91051",
+    "name": "Bow Plate",
+    "category": "Hardware",
+    "description": "One-piece bow plate for the 420, FJ and V15.",
+    "vendors": [
+      {
+        "name": "West Coast Sailing – Bow Plate (C420/FJ/V-15)",
+        "url": "https://westcoastsailing.net/bow-plate-420-fj-v-15/"
       }
     ]
   },
@@ -123,11 +339,255 @@
     "id": "91328",
     "name": "Cam Cleat",
     "category": "Hardware",
-    "description": "Cam cleat for control lines (Harken 150).",
+    "description": "Cam cleats for mainsheet and controls. Colie's cleat category lists Harken cam cleats; match the model to your boat.",
     "vendors": [
       {
-        "name": "Colie Sails",
-        "url": "https://coliesail.com/search?q=vanguard+15"
+        "name": "Colie Sails – Cleats category (Harken cam cleats)",
+        "url": "https://coliesail.com/hardware/cleats.html"
+      }
+    ]
+  },
+  {
+    "id": "mainsheet-retainer",
+    "name": "Mainsheet Retainer Loop",
+    "category": "Hardware",
+    "description": "Retainer loop for the V15 boom.",
+    "vendors": [
+      {
+        "name": "Colie Sails – V15 Mainsheet Hanger",
+        "url": "https://coliesail.com/products/v15-mainsheet-hanger"
+      }
+    ]
+  },
+  {
+    "id": "81060",
+    "name": "Main Sheet",
+    "category": "Running Rigging",
+    "description": "8mm main sheet with integrated tails that form the bridle.",
+    "vendors": [
+      {
+        "name": "West Coast Sailing – V15 Main Sheet w/ Tails",
+        "url": "https://westcoastsailing.net/v15-main-sheet-w-tails-vg15300/"
+      }
+    ]
+  },
+  {
+    "id": "jib-sheet",
+    "name": "Jib Sheet",
+    "category": "Running Rigging",
+    "description": "V15 jib sheet, 8mm. Also sold as pre-cut line (25 ft).",
+    "vendors": [
+      {
+        "name": "West Coast Sailing – V15 Jib Sheet (SSR)",
+        "url": "https://westcoastsailing.net/v15-jib-sheet-ssr-vg15121/"
+      },
+      {
+        "name": "West Coast Sailing – Pre-Cut Line: V15 Jibsheet (25 Ft)",
+        "url": "https://westcoastsailing.net/v15-jibsheet/"
+      }
+    ]
+  },
+  {
+    "id": "vang-line",
+    "name": "Vang Line",
+    "category": "Running Rigging",
+    "description": "5mm vang control line.",
+    "vendors": [
+      {
+        "name": "West Coast Sailing – V15 Vang (Pro)",
+        "url": "https://westcoastsailing.net/v15-vang-pro-vg15152/"
+      }
+    ]
+  },
+  {
+    "id": "outhaul",
+    "name": "Outhaul",
+    "category": "Running Rigging",
+    "description": "5mm outhaul control line. Also sold as pre-cut line (11 ft).",
+    "vendors": [
+      {
+        "name": "West Coast Sailing – V15 Outhaul (Pro)",
+        "url": "https://westcoastsailing.net/v15-outhaul-pro-vg15142/"
+      },
+      {
+        "name": "West Coast Sailing – Pre-Cut Line: V15 Outhaul (11 Ft)",
+        "url": "https://westcoastsailing.net/pre-cut-line-v15-outhaul-11-ft/"
+      }
+    ]
+  },
+  {
+    "id": "cunningham",
+    "name": "Cunningham",
+    "category": "Running Rigging",
+    "description": "5mm cunningham control line. Also sold as pre-cut line (4 ft).",
+    "vendors": [
+      {
+        "name": "West Coast Sailing – V15 Cunningham (Pro)",
+        "url": "https://westcoastsailing.net/v15-cunningham-pro-vg15132/"
+      },
+      {
+        "name": "West Coast Sailing – Pre-Cut Line: V15 Cunningham (4 Ft)",
+        "url": "https://westcoastsailing.net/v15-cunningham/"
+      }
+    ]
+  },
+  {
+    "id": "main-halyard",
+    "name": "Main Halyard",
+    "category": "Running Rigging",
+    "description": "Pre-cut main halyard, 41 ft.",
+    "vendors": [
+      {
+        "name": "West Coast Sailing – Pre-Cut Line: V15 Main Halyard (41 Ft)",
+        "url": "https://westcoastsailing.net/v15-main-halyard/"
+      }
+    ]
+  },
+  {
+    "id": "90505",
+    "name": "Jib Halyard (complete)",
+    "category": "Running Rigging",
+    "description": "Two-part halyard with a wire component and rope tail, as fitted to new production boats.",
+    "vendors": [
+      {
+        "name": "West Coast Sailing – V15 Jib Halyard (Complete)",
+        "url": "https://westcoastsailing.net/v15-jib-halyard-complete-vg15400/"
+      }
+    ]
+  },
+  {
+    "id": "jib-halyard-adjuster",
+    "name": "Jib Halyard Adjuster",
+    "category": "Running Rigging",
+    "description": "5mm adjuster line with end whips.",
+    "vendors": [
+      {
+        "name": "West Coast Sailing – V15 Jib Halyard Adjuster",
+        "url": "https://westcoastsailing.net/v15-jib-halyard-adjuster-vg15101/"
+      }
+    ]
+  },
+  {
+    "id": "dagger-retainer",
+    "name": "Daggerboard Retainer",
+    "category": "Running Rigging",
+    "description": "Pre-cut 5 ft daggerboard retainer line.",
+    "vendors": [
+      {
+        "name": "West Coast Sailing – Pre-Cut Line: V15 Daggerboard Retainer (5 Ft)",
+        "url": "https://westcoastsailing.net/v15-daggerboard-retainer/"
+      }
+    ]
+  },
+  {
+    "id": "87137",
+    "name": "Hull Cover",
+    "category": "Covers & Storage",
+    "description": "Cover for the hull when stored or transported upside down, or carried upright on a trailer. Check the style you need.",
+    "vendors": [
+      {
+        "name": "West Coast Sailing – V15 Hull Cover (Colie)",
+        "url": "https://westcoastsailing.net/v15-hull-cover-colie/"
+      },
+      {
+        "name": "West Coast Sailing – V15 Hull Cover – Trailer (Colie)",
+        "url": "https://westcoastsailing.net/v15-hull-cover-trailer-colie/"
+      },
+      {
+        "name": "Colie Sails – V15 Bottom Cover: Colie Deluxe",
+        "url": "https://coliesail.com/products/v15-bottom-cover-colie-deluxe"
+      }
+    ]
+  },
+  {
+    "id": "87135",
+    "name": "Top Cover (mast down)",
+    "category": "Covers & Storage",
+    "description": "Deck cover for an upright boat with the mast down: storage and trailering.",
+    "vendors": [
+      {
+        "name": "West Coast Sailing – V15 Top Cover – Mast Down (Colie)",
+        "url": "https://westcoastsailing.net/v15-top-cover-mast-down-colie/"
+      },
+      {
+        "name": "Colie Sails – V15 Trailering Top Cover: Colie Deluxe",
+        "url": "https://coliesail.com/products/v15-trailering-top-cover-colie-deluxe"
+      },
+      {
+        "name": "Kinder Industries – Flat Deck Cover for Trailering",
+        "url": "https://www.kinderindustries.com/product/v15-deck-cover-flat-for-trailering/"
+      }
+    ]
+  },
+  {
+    "id": "87136",
+    "name": "Top Cover (mast up)",
+    "category": "Covers & Storage",
+    "description": "Cover for highway travel, storage and dinghy-lot storage with the mast up.",
+    "vendors": [
+      {
+        "name": "West Coast Sailing – V15 Top Cover – Mast Up (Colie)",
+        "url": "https://westcoastsailing.net/v15-top-cover-mast-up-colie/"
+      },
+      {
+        "name": "Colie Sails – Vanguard 15 covers (Rig Up Top Cover)",
+        "url": "https://coliesail.com/covers/vanguard-15.html"
+      }
+    ]
+  },
+  {
+    "id": "87138",
+    "name": "Blade Bag",
+    "category": "Covers & Storage",
+    "description": "Bag for the rudder, tiller and extension, with a mesh pocket.",
+    "vendors": [
+      {
+        "name": "West Coast Sailing – V15 Blade Bag (Colie)",
+        "url": "https://westcoastsailing.net/v15-blade-bag-colie/"
+      },
+      {
+        "name": "Colie Sails – V15 Blade Bag: Colie Deluxe",
+        "url": "https://coliesail.com/products/v15-blade-blade-colie-deluxe"
+      }
+    ]
+  },
+  {
+    "id": "mast-bag",
+    "name": "Mast Bag",
+    "category": "Covers & Storage",
+    "description": "Padded mast bag with cinch cord.",
+    "vendors": [
+      {
+        "name": "Kinder Industries – Vanguard 15 Mast Bag",
+        "url": "https://www.kinderindustries.com/product/v15-mast-bag/"
+      }
+    ]
+  },
+  {
+    "id": "dolly-single",
+    "name": "Dolly",
+    "category": "Dollies & Trailers",
+    "description": "Dynamic dolly sized for the Vanguard 15, made in the USA.",
+    "vendors": [
+      {
+        "name": "West Coast Sailing – Vanguard 15 Sailboat Dolly",
+        "url": "https://westcoastsailing.net/vanguard-15-sailboat-dolly/"
+      },
+      {
+        "name": "The Dinghy Shop (Amityville, NY) – Dynamic Vanguard 15 Dolly",
+        "url": "https://www.dinghyshop.com/product/15019-1.html"
+      }
+    ]
+  },
+  {
+    "id": "dolly-double",
+    "name": "Dolly (double)",
+    "category": "Dollies & Trailers",
+    "description": "Dynamic double dolly for the Vanguard 15.",
+    "vendors": [
+      {
+        "name": "West Coast Sailing – Vanguard 15 Sailboat Dolly (Double)",
+        "url": "https://westcoastsailing.net/vanguard-15-sailboat-dolly-double/"
       }
     ]
   }

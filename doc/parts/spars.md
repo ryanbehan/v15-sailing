@@ -10,5 +10,6 @@ The Vanguard 15 mast and boom are aluminum.
 - **Boom**: Ensure the vang attachment is secure.
 
 ## Vendors
-*   **[West Coast Sailing](https://westcoastsailing.net/parts/vanguard-15-sailboat-parts):** Replacement masts, booms, and spar fittings.
-*   **[Colie Sails](https://coliesail.com/search?q=vanguard+15):** Spar parts and accessories.
+*   **[West Coast Sailing](https://westcoastsailing.net/parts/vanguard-15-sailboat-parts):** Spar fittings: shrouds, forestay, gooseneck, hounds, masthead, spreader bracket, bails and vang. Complete masts and booms are not listed.
+*   **[Colie Sails](https://coliesail.com/vanguard-15-masthead-assembly.html):** Masthead assembly, [shroud](https://coliesail.com/products/vanguard-15-shroud) and [mast sleeve](https://coliesail.com/products/v15-mast-sleeve).
+*   **[Rig-Rite](https://www.rigrite.com/Spars/Kenyon_Spars/B-boom.php):** Kenyon B-section boom tube and kits; lists the Vanguard 15 among compatible boats.

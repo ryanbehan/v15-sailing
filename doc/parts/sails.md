@@ -10,7 +10,6 @@ Vanguard 15 sails are one-design.
 - **Jib**: Dacron
 
 ## Vendors
-*   **[North Sails](https://www.northsails.com/pages/one-design):** The official manufacturer of class-legal Vanguard 15 sails.
-*   **[West Coast Sailing](https://westcoastsailing.net/parts/vanguard-15-sailboat-parts):** Retailer for V15 sails and accessories.
-*   **[Quantum Sails](https://www.quantumsails.com/):** Custom sail options.
-*   **[Neil Pryde](https://www.neilprydesails.com/):** Performance sails.
+*   **[North Sails](https://www.northsails.com/en-us/products/vanguard-15-mainsail):** The class sailmaker. North makes the Vanguard 15 mainsail and jib, sold direct, and states its design is the only one the class allows. [Jib](https://www.northsails.com/en-us/products/vanguard-15-jib).
+
+Sails from other sailmakers are not class-legal.

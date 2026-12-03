@@ -14,4 +14,4 @@ Recommended line lengths and diameters:
 
 ## Vendors
 *   **[West Coast Sailing](https://westcoastsailing.net/parts/vanguard-15-sailboat-parts):** Complete line packages and individual sheets.
-*   **[Colie Sails](https://coliesail.com/search?q=vanguard+15):** Custom spliced lines and tapered sheets.
+*   **[Colie Sails](https://coliesail.com/products/v15-mainsheet-hanger):** Mainsheet retainer loop for the V15 boom.
