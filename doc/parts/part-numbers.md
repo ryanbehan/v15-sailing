@@ -51,7 +51,7 @@ This catalog lists part numbers and descriptions for the Vanguard 15, based on t
 
 ## Recommended Vendors
 *   **[West Coast Sailing](https://westcoastsailing.net/parts/vanguard-15-sailboat-parts)**: Extensive inventory of V15 parts, sails, and rigging.
-*   **[Colie Sails](https://coliesail.com/covers/vanguard-15.html)**: V15 covers, shroud, masthead and small fittings.
+*   **[Colie Sails](https://coliesail.com/products/v15-bottom-cover-colie-deluxe)**: V15 covers, shroud, masthead and small fittings.
 *   **[Intensity Sails](https://www.intensitysails.com/frprublforcf.html)**: FRP rudder blade for the CFJ and V15.
 *   **[North Sails](https://www.northsails.com/en-us/products/vanguard-15-mainsail)**: Class sails.
 *   **[Neil Pryde Sails](https://www.neilprydesails.com/inshore)**: Dinghy and inshore sails for practice or club use; not class-legal.

@@ -127,7 +127,7 @@
       },
       {
         "name": "Colie Sails – Vanguard 15 Masthead Assembly",
-        "url": "https://coliesail.com/vanguard-15-masthead-assembly.html"
+        "url": "https://coliesail.com/products/vanguard-15-masthead-assembly"
       }
     ]
   },
@@ -312,10 +312,6 @@
       {
         "name": "West Coast Sailing – Boom Tack Fast Pin (C420/FJ/V15)",
         "url": "https://westcoastsailing.net/boom-tack-fast-pin-420-fj-v15/"
-      },
-      {
-        "name": "Colie Sails – Fast Pin for Tack of V15 Mainsail",
-        "url": "https://coliesail.com/fast-pin-for-tack-of-v15-mainsail-1-4.html"
       }
     ]
   },
@@ -340,18 +336,6 @@
       {
         "name": "West Coast Sailing – Bow Plate (C420/FJ/V-15)",
         "url": "https://westcoastsailing.net/bow-plate-420-fj-v-15/"
-      }
-    ]
-  },
-  {
-    "id": "91328",
-    "name": "Cam Cleat",
-    "category": "Hardware",
-    "description": "Cam cleats for mainsheet and controls. Colie's cleat category lists Harken cam cleats; match the model to your boat.",
-    "vendors": [
-      {
-        "name": "Colie Sails – Cleats category (Harken cam cleats)",
-        "url": "https://coliesail.com/hardware/cleats.html"
       }
     ]
   },
@@ -538,8 +522,8 @@
         "url": "https://westcoastsailing.net/v15-top-cover-mast-up-colie/"
       },
       {
-        "name": "Colie Sails – Vanguard 15 covers (Rig Up Top Cover)",
-        "url": "https://coliesail.com/covers/vanguard-15.html"
+        "name": "Colie Sails – V15 Rig Up Top Cover: Colie Deluxe",
+        "url": "https://coliesail.com/products/v15-rig-up-top-cover-colie-deluxe"
       }
     ]
   },

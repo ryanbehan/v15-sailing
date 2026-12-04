@@ -22,7 +22,7 @@ Looking for parts for your Vanguard 15? The boat is out of production, so most p
 ## Hardware
 - **Gooseneck, Hounds, Masthead, Bails, Fast Pins, Cleats**
   - [West Coast Sailing](https://westcoastsailing.net/parts/vanguard-15-sailboat-parts)
-  - [Colie Sails](https://coliesail.com/vanguard-15-masthead-assembly.html)
+  - [Colie Sails](https://coliesail.com/products/vanguard-15-masthead-assembly)
 
 ## Mast & Boom Parts
 - **Mast Sleeve, Boom Tube, Spar Fittings**
@@ -39,7 +39,7 @@ Looking for parts for your Vanguard 15? The boat is out of production, so most p
 
 ## Covers, Bags & Dollies
 - **Hull and Deck Covers, Blade Bag, Mast Bag, Dollies**
-  - [Colie Sails](https://coliesail.com/covers/vanguard-15.html)
+  - [Colie Sails](https://coliesail.com/products/v15-bottom-cover-colie-deluxe)
   - [Kinder Industries](https://www.kinderindustries.com/product-category/racing-one-design/racing-one-design-dinghies/racing-one-design-vanguard-15/)
   - [West Coast Sailing](https://westcoastsailing.net/vanguard-15-sailboat-dolly/)
   - [The Dinghy Shop (dolly)](https://www.dinghyshop.com/product/15019-1.html)
@@ -47,7 +47,7 @@ Looking for parts for your Vanguard 15? The boat is out of production, so most p
 
 ## Hard-to-find parts
   - [Sail22](https://www.sail22.com/contact) offers concierge sourcing; ask by email or phone.
-  - [eBay](https://www.ebay.com/sch/i.html?_nkw=vanguard+15) for used parts and boats.
+  - [eBay](https://www.ebay.com/) for used parts and boats (search for Vanguard 15; a live results page could not be confirmed from here).
 
 ---
 

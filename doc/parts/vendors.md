@@ -12,9 +12,8 @@ The Vanguard 15 is out of production (the last builder, LaserPerformance, appear
 
 ## Parts, rigging and hardware
 *   **[West Coast Sailing](https://westcoastsailing.net/parts/vanguard-15-sailboat-parts):** The largest V15 parts list: lines, rigging, spar fittings, hardware, covers and dollies. Notes that some LaserPerformance-only parts are unavailable.
-*   **[Colie Sails](https://coliesail.com/covers/vanguard-15.html):** Covers, blade bag and mast sleeve made in New Jersey, plus [shroud](https://coliesail.com/products/vanguard-15-shroud), [masthead assembly](https://coliesail.com/vanguard-15-masthead-assembly.html), [tack fast pin](https://coliesail.com/fast-pin-for-tack-of-v15-mainsail-1-4.html) and [mainsheet retainer](https://coliesail.com/products/v15-mainsheet-hanger).
+*   **[Colie Sails](https://coliesail.com/products/v15-bottom-cover-colie-deluxe):** Covers, blade bag and mast sleeve made in New Jersey, plus [shroud](https://coliesail.com/products/vanguard-15-shroud), [masthead assembly](https://coliesail.com/products/vanguard-15-masthead-assembly) and [mainsheet retainer](https://coliesail.com/products/v15-mainsheet-hanger).
 *   **[Sail22](https://www.sail22.com/contact):** Concierge sourcing for hard-to-find parts and regatta support. The V15 is not on its listed vendor boats, so ask by email or phone.
-*   **[Toad Marine Supply](https://www.toadmarinesupply.com/products/):** Products listing that names Vanguard 15 categories. The old Ships Store V15 category page is down (database error); confirm stock before ordering.
 *   **[Vela Sailing Supply](https://velasailingsupply.com/):** Hardware and dinghy parts. Lists [Dynamic V15 Type 3](https://velasailingsupply.com/products/dynamic-dollies-vanguard-15-type-3) and [Type 5](https://velasailingsupply.com/products/dynamic-dollies-vanguard-15-type-5) dollies.
 
 ## Foils and spars
@@ -29,7 +28,7 @@ The Vanguard 15 is out of production (the last builder, LaserPerformance, appear
 ## Other sources
 *   **[The Boat Locker](https://www.boatlocker.com/)** (Bridgeport, CT): Club 420 and FJ parts; some hardware is shared with the V15.
 *   **[Zim Sailing](https://zimsailing.com/):** Builds the C420, FJ, Opti, ILCA and ISCA, not the Vanguard 15. Makes hardware shared with the 420 and FJ that also fits the V15, sold for V15 through West Coast Sailing.
-*   **[West Marine](https://www.westmarine.com/)** and **[eBay](https://www.ebay.com/sch/i.html?_nkw=vanguard+15):** General hardware, and used or hard-to-find parts.
+*   **[West Marine](https://www.westmarine.com/)** and **[eBay](https://www.ebay.com/):** General hardware, and a used marketplace. A V15-specific eBay results page could not be confirmed from here.
 
 ## Manufacturer
 *   **LaserPerformance:** The last builder of the Vanguard 15. Its original parts locator (part numbers) is hosted by [West Coast Sailing](https://westcoastsailing.net/content/parts-locators/parts-guide-vanguard-15-laser-performance.pdf).
