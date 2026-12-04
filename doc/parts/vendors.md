@@ -8,12 +8,14 @@ The Vanguard 15 is out of production (the last builder, LaserPerformance, appear
 
 ## Class sails
 *   **[North Sails](https://www.northsails.com/en-us/products/vanguard-15-mainsail):** Makes the Vanguard 15 mainsail and jib, sold direct, and states its design is the only one the class allows. [Jib](https://www.northsails.com/en-us/products/vanguard-15-jib). Sails from other makers are not class-legal.
+*   **[Neil Pryde Sails](https://www.neilprydesails.com/inshore):** Dinghy and inshore sails for practice or club use. No V15 class-legal statement was found.
 
 ## Parts, rigging and hardware
 *   **[West Coast Sailing](https://westcoastsailing.net/parts/vanguard-15-sailboat-parts):** The largest V15 parts list: lines, rigging, spar fittings, hardware, covers and dollies. Notes that some LaserPerformance-only parts are unavailable.
 *   **[Colie Sails](https://coliesail.com/covers/vanguard-15.html):** Covers, blade bag and mast sleeve made in New Jersey, plus [shroud](https://coliesail.com/products/vanguard-15-shroud), [masthead assembly](https://coliesail.com/vanguard-15-masthead-assembly.html), [tack fast pin](https://coliesail.com/fast-pin-for-tack-of-v15-mainsail-1-4.html) and [mainsheet retainer](https://coliesail.com/products/v15-mainsheet-hanger).
 *   **[Sail22](https://www.sail22.com/contact):** Concierge sourcing for hard-to-find parts and regatta support. The V15 is not on its listed vendor boats, so ask by email or phone.
 *   **[Toad Marine Supply](https://shop.toadmarinesupply.com/ships_store/?name=Vanguard+15&p=categorydetails1&parentid=7016&sectionid=7079):** Lists a Vanguard 15 category; stock is not confirmed.
+*   **[Vela Sailing Supply](https://velasailingsupply.com/):** Hardware and dinghy parts. Lists [Dynamic V15 Type 3](https://velasailingsupply.com/products/dynamic-dollies-vanguard-15-type-3) and [Type 5](https://velasailingsupply.com/products/dynamic-dollies-vanguard-15-type-5) dollies.
 
 ## Foils and spars
 *   **[Intensity Sails](https://www.intensitysails.com/frprublforcf.html):** FRP rudder blade made for the CFJ and also used on the V15.
@@ -22,6 +24,7 @@ The Vanguard 15 is out of production (the last builder, LaserPerformance, appear
 ## Covers, dollies and bags
 *   **[Kinder Industries](https://www.kinderindustries.com/product-category/racing-one-design/racing-one-design-dinghies/racing-one-design-vanguard-15/):** Covers, mast sleeve and mast bag.
 *   **[The Dinghy Shop](https://www.dinghyshop.com/product/15019-1.html)** (Amityville, NY): Dynamic Vanguard 15 dolly. [Pre-owned boats](https://www.dinghyshop.com/category/PreOwned.html).
+*   **[Vela Sailing Supply](https://velasailingsupply.com/products/dynamic-dollies-vanguard-15-type-3):** Dynamic Vanguard 15 Type 3 and [Type 5](https://velasailingsupply.com/products/dynamic-dollies-vanguard-15-type-5) dollies.
 
 ## Other sources
 *   **[The Boat Locker](https://www.boatlocker.com/)** (Bridgeport, CT): Club 420 and FJ parts; some hardware is shared with the V15.

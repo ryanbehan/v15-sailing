@@ -54,6 +54,8 @@ This catalog lists part numbers and descriptions for the Vanguard 15, based on t
 *   **[Colie Sails](https://coliesail.com/covers/vanguard-15.html)**: V15 covers, shroud, masthead and small fittings.
 *   **[Intensity Sails](https://www.intensitysails.com/frprublforcf.html)**: FRP rudder blade for the CFJ and V15.
 *   **[North Sails](https://www.northsails.com/en-us/products/vanguard-15-mainsail)**: Class sails.
+*   **[Neil Pryde Sails](https://www.neilprydesails.com/inshore)**: Dinghy and inshore sails for practice or club use; not class-legal.
+*   **[Vela Sailing Supply](https://velasailingsupply.com/)**: Hardware and dinghy parts, including V15 dollies.
 *   **[Parts finder](/parts/catalog/)**: Every vendor we know for each part.
 
 > [!TIP]
