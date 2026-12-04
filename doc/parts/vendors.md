@@ -14,7 +14,7 @@ The Vanguard 15 is out of production (the last builder, LaserPerformance, appear
 *   **[West Coast Sailing](https://westcoastsailing.net/parts/vanguard-15-sailboat-parts):** The largest V15 parts list: lines, rigging, spar fittings, hardware, covers and dollies. Notes that some LaserPerformance-only parts are unavailable.
 *   **[Colie Sails](https://coliesail.com/covers/vanguard-15.html):** Covers, blade bag and mast sleeve made in New Jersey, plus [shroud](https://coliesail.com/products/vanguard-15-shroud), [masthead assembly](https://coliesail.com/vanguard-15-masthead-assembly.html), [tack fast pin](https://coliesail.com/fast-pin-for-tack-of-v15-mainsail-1-4.html) and [mainsheet retainer](https://coliesail.com/products/v15-mainsheet-hanger).
 *   **[Sail22](https://www.sail22.com/contact):** Concierge sourcing for hard-to-find parts and regatta support. The V15 is not on its listed vendor boats, so ask by email or phone.
-*   **[Toad Marine Supply](https://shop.toadmarinesupply.com/ships_store/?name=Vanguard+15&p=categorydetails1&parentid=7016&sectionid=7079):** Lists a Vanguard 15 category; stock is not confirmed.
+*   **[Toad Marine Supply](https://www.toadmarinesupply.com/products/):** Products listing that names Vanguard 15 categories. The old Ships Store V15 category page is down (database error); confirm stock before ordering.
 *   **[Vela Sailing Supply](https://velasailingsupply.com/):** Hardware and dinghy parts. Lists [Dynamic V15 Type 3](https://velasailingsupply.com/products/dynamic-dollies-vanguard-15-type-3) and [Type 5](https://velasailingsupply.com/products/dynamic-dollies-vanguard-15-type-5) dollies.
 
 ## Foils and spars
