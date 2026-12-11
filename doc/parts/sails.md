@@ -14,4 +14,4 @@ Vanguard 15 sails are one-design.
 
 Sails from other sailmakers are not class-legal.
 
-*   **[Neil Pryde Sails](https://www.neilprydesails.com/inshore):** Makes dinghy and inshore sails. No V15 class-legal statement was found, so treat these as practice or club sails. North remains the class sail.
+*   **[Neil Pryde Sails](https://www.neilprydesails.com/sail-quote):** Makes dinghy and inshore sails. No V15 class-legal statement was found, so treat these as practice or club sails. North remains the class sail.

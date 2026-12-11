@@ -8,7 +8,7 @@ The Vanguard 15 is out of production (the last builder, LaserPerformance, appear
 
 ## Class sails
 *   **[North Sails](https://www.northsails.com/en-us/products/vanguard-15-mainsail):** Makes the Vanguard 15 mainsail and jib, sold direct, and states its design is the only one the class allows. [Jib](https://www.northsails.com/en-us/products/vanguard-15-jib). Sails from other makers are not class-legal.
-*   **[Neil Pryde Sails](https://www.neilprydesails.com/inshore):** Dinghy and inshore sails for practice or club use. No V15 class-legal statement was found.
+*   **[Neil Pryde Sails](https://www.neilprydesails.com/sail-quote):** Dinghy and inshore sails for practice or club use. No V15 class-legal statement was found.
 
 ## Parts, rigging and hardware
 *   **[West Coast Sailing](https://westcoastsailing.net/parts/vanguard-15-sailboat-parts):** The largest V15 parts list: lines, rigging, spar fittings, hardware, covers and dollies. Notes that some LaserPerformance-only parts are unavailable.

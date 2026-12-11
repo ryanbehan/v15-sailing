@@ -17,7 +17,7 @@ Looking for parts for your Vanguard 15? The boat is out of production, so most p
 ## Sails (class-legal)
 - **Main, Jib**
   - [North Sails](https://www.northsails.com/en-us/products/vanguard-15-mainsail) is the class sailmaker and states its design is the only one the class allows. Sails from other makers are not class-legal.
-  - [Neil Pryde Sails](https://www.neilprydesails.com/inshore) makes dinghy and inshore sails for practice or club use. No V15 class-legal statement was found.
+  - [Neil Pryde Sails](https://www.neilprydesails.com/sail-quote) makes dinghy and inshore sails for practice or club use. No V15 class-legal statement was found.
 
 ## Hardware
 - **Gooseneck, Hounds, Masthead, Bails, Fast Pins, Cleats**
