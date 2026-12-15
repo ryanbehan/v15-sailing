@@ -44,10 +44,6 @@ async function getMarkdownArticles() {
   }
 }
 
-export async function getParts() {
-  return readCollection('parts');
-}
-
 export async function getRegattas() {
   return readCollection('regattas');
 }

@@ -21,18 +21,46 @@ collections:
       - { label: Title, name: title, widget: string }
       - { label: Description, name: description, widget: text }
       - { label: Body, name: body, widget: markdown }
-  - name: parts
-    label: Parts
-    folder: content/parts
-    create: true
-    delete: true
-    slug: "{{slug}}"
-    extension: json
-    format: json
-    fields:
-      - { label: Name, name: name, widget: string }
-      - { label: URL, name: url, widget: string }
-      - { label: Description, name: description, widget: text }
+  - name: vendors
+    label: Parts Vendors
+    files:
+      - label: Vendor directory (parts page and /parts/vendors/)
+        name: vendors
+        file: content/vendors.json
+        format: json
+        fields:
+          - { label: Intro, name: intro, widget: text }
+          - { label: Class sails note, name: classSailsNote, widget: text }
+          - label: Groups
+            name: groups
+            widget: list
+            fields:
+              - { label: Id, name: id, widget: string }
+              - { label: Title, name: title, widget: string }
+              - label: Vendors
+                name: vendors
+                widget: list
+                fields:
+                  - { label: Id, name: id, widget: string }
+                  - { label: Name, name: name, widget: string }
+                  - { label: URL, name: url, widget: string }
+                  - { label: Description, name: description, widget: text }
+                  - label: Extra links
+                    name: links
+                    widget: list
+                    required: false
+                    fields:
+                      - { label: Label, name: label, widget: string }
+                      - { label: URL, name: url, widget: string }
+          - label: Manufacturer
+            name: manufacturer
+            widget: object
+            fields:
+              - { label: Name, name: name, widget: string }
+              - { label: Description, name: description, widget: text }
+              - { label: URL, name: url, widget: string }
+              - { label: Link label, name: linkLabel, widget: string }
+          - { label: Parts partners contact email, name: partnersContact, widget: string }
   - name: regattas
     label: Regattas
     folder: content/regattas

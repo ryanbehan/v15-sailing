@@ -34,7 +34,7 @@ Looking for parts for your Vanguard 15? The boat is out of production, so most p
 ## Rudder & Daggerboard
 - **Rudder blade, tiller joint**
   - [Intensity Sails (rudder blade)](https://www.intensitysails.com/frprublforcf.html)
-  - [West Coast Sailing](https://westcoastsailing.net/omniflex-tiller-joint-universal/)
+  - [West Coast Sailing (tiller joint is listed on its V15 parts page)](https://westcoastsailing.net/parts/vanguard-15-sailboat-parts)
   - Complete rudders and daggerboards were not found online; ask [West Coast Sailing](https://westcoastsailing.net/parts/vanguard-15-sailboat-parts) or [Sail22](https://www.sail22.com/contact).
 
 ## Covers, Bags & Dollies

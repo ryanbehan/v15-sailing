@@ -1,0 +1,151 @@
+{
+  "intro": "The Vanguard 15 is out of production (the last builder, LaserPerformance, appears to have closed in 2025), so parts come from several vendors. Many fittings are shared with the Club 420 and FJ. Use the parts finder to see every vendor for a given part.",
+  "classSailsNote": "North Sails makes the Vanguard 15 mainsail and jib and states that its design is the only one the class allows. Sails from other makers, including Neil Pryde Sails, are for practice or club use and are not class-legal.",
+  "groups": [
+    {
+      "id": "class-sails",
+      "title": "Class sails",
+      "vendors": [
+        {
+          "id": "north-sails",
+          "name": "North Sails",
+          "url": "https://www.northsails.com/en-us/products/vanguard-15-mainsail",
+          "description": "Class sails. North makes the Vanguard 15 mainsail and jib and states they use the only design the class allows. Sold direct.",
+          "links": [
+            {
+              "label": "Jib",
+              "url": "https://www.northsails.com/en-us/products/vanguard-15-jib"
+            }
+          ]
+        },
+        {
+          "id": "neil-pryde-sails",
+          "name": "Neil Pryde Sails",
+          "url": "https://www.neilprydesails.com/sail-quote",
+          "description": "Dinghy and inshore sailmaker. No V15 class-legal statement was found, so these are for practice or club use. North Sails remains the class sail. The windsurfing brand at neilpryde.com points yacht and dinghy sail customers here."
+        }
+      ]
+    },
+    {
+      "id": "parts-rigging-hardware",
+      "title": "Parts, rigging and hardware",
+      "vendors": [
+        {
+          "id": "west-coast-sailing",
+          "name": "West Coast Sailing",
+          "url": "https://westcoastsailing.net/parts/vanguard-15-sailboat-parts",
+          "description": "The largest V15 parts list online: lines, rigging, spar fittings, hardware, Colie covers and Dynamic dollies. Notes that some LaserPerformance-only parts are unavailable."
+        },
+        {
+          "id": "colie-sails",
+          "name": "Colie Sails",
+          "url": "https://coliesail.com/products/v15-bottom-cover-colie-deluxe",
+          "description": "V15 covers, blade bag and mast sleeve made in Point Pleasant, NJ, plus shroud, masthead assembly and mainsheet retainer.",
+          "links": [
+            {
+              "label": "Shroud",
+              "url": "https://coliesail.com/products/vanguard-15-shroud"
+            },
+            {
+              "label": "Masthead assembly",
+              "url": "https://coliesail.com/products/vanguard-15-masthead-assembly"
+            },
+            {
+              "label": "Mainsheet retainer",
+              "url": "https://coliesail.com/products/v15-mainsheet-hanger"
+            }
+          ]
+        },
+        {
+          "id": "sail22",
+          "name": "Sail22",
+          "url": "https://www.sail22.com/contact",
+          "description": "Concierge sourcing for hard-to-find parts and on-site regatta support; the V15 is not on its listed vendor boats, so ask by email or phone. Presented the 2020 Lake Max Vanguard 15 Series."
+        },
+        {
+          "id": "vela-sailing-supply",
+          "name": "Vela Sailing Supply",
+          "url": "https://velasailingsupply.com/",
+          "description": "Hardware and dinghy parts retailer. Lists Dynamic Vanguard 15 dollies (Type 3 and Type 5). Confirm stock before ordering.",
+          "links": [
+            {
+              "label": "Dynamic V15 Type 3 dolly",
+              "url": "https://velasailingsupply.com/products/dynamic-dollies-vanguard-15-type-3"
+            },
+            {
+              "label": "Type 5 dolly",
+              "url": "https://velasailingsupply.com/products/dynamic-dollies-vanguard-15-type-5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "foils-and-spars",
+      "title": "Foils and spars",
+      "vendors": [
+        {
+          "id": "intensity-sails",
+          "name": "Intensity Sails",
+          "url": "https://www.intensitysails.com/frprublforcf.html",
+          "description": "FRP rudder blade made for the CFJ that is also used on the V15."
+        },
+        {
+          "id": "rig-rite",
+          "name": "Rig-Rite",
+          "url": "https://www.rigrite.com/Spars/Kenyon_Spars/B-boom.php",
+          "description": "Spar tubes and kits. Lists the Vanguard 15 among boats using its Kenyon B-section boom tube."
+        }
+      ]
+    },
+    {
+      "id": "covers-dollies-bags",
+      "title": "Covers, dollies and bags",
+      "vendors": [
+        {
+          "id": "kinder-industries",
+          "name": "Kinder Industries",
+          "url": "https://www.kinderindustries.com/product-category/racing-one-design/racing-one-design-dinghies/racing-one-design-vanguard-15/",
+          "description": "V15 covers, mast sleeve and mast bag."
+        },
+        {
+          "id": "dinghy-shop",
+          "name": "The Dinghy Shop (Amityville, NY)",
+          "url": "https://www.dinghyshop.com/product/15019-1.html",
+          "description": "Long Island dealer with a Dynamic Vanguard 15 dolly page. Also lists pre-owned boats."
+        }
+      ]
+    },
+    {
+      "id": "other-sources",
+      "title": "Other sources",
+      "vendors": [
+        {
+          "id": "boat-locker",
+          "name": "The Boat Locker (Bridgeport, CT)",
+          "url": "https://www.boatlocker.com/shop/category/parts-1049",
+          "description": "Connecticut small-boat dealer with a Club 420 parts section. Some Club 420 hardware is shared with the V15, but no V15 listing was found, so ask."
+        },
+        {
+          "id": "zim-sailing",
+          "name": "Zim Sailing",
+          "url": "https://zimsailing.com/",
+          "description": "Builds C420, FJ, Opti, ILCA and ISCA boats; it does not build the Vanguard 15. Makes gooseneck, hounds, masthead and bail hardware shared with the 420 and FJ that also fits the V15 (sold through West Coast Sailing). Offers discounted club program accounts."
+        },
+        {
+          "id": "ebay",
+          "name": "eBay",
+          "url": "https://www.ebay.com/",
+          "description": "General used-goods marketplace. A V15-specific results page could not be confirmed from here; search the site for Vanguard 15."
+        }
+      ]
+    }
+  ],
+  "manufacturer": {
+    "name": "LaserPerformance",
+    "description": "The last builder of the Vanguard 15. Its original parts locator (part numbers) is hosted by West Coast Sailing.",
+    "url": "https://westcoastsailing.net/content/parts-locators/parts-guide-vanguard-15-laser-performance.pdf",
+    "linkLabel": "Parts locator (PDF)"
+  },
+  "partnersContact": "skipper@v-15.org"
+}
