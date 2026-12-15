@@ -42,7 +42,8 @@ Looking for parts for your Vanguard 15? The boat is out of production, so most p
   - [Colie Sails](https://coliesail.com/products/v15-bottom-cover-colie-deluxe)
   - [Kinder Industries](https://www.kinderindustries.com/product-category/racing-one-design/racing-one-design-dinghies/racing-one-design-vanguard-15/)
   - [West Coast Sailing](https://westcoastsailing.net/vanguard-15-sailboat-dolly/)
-  - [The Dinghy Shop (dolly)](https://www.dinghyshop.com/product/15019-1.html)
+  - [The Dinghy Shop (dolly, double-tube model 15019-1)](https://www.dinghyshop.com/product/15019-1.html)
+  - [Colie Sails (Vanguard 15 dolly by Dynamic Dollies)](https://coliesail.com/products/vanguard-15-dolly-by-dynamic-dollies)
   - [Vela Sailing Supply (Type 3 dolly)](https://velasailingsupply.com/products/dynamic-dollies-vanguard-15-type-3) and [Type 5](https://velasailingsupply.com/products/dynamic-dollies-vanguard-15-type-5)
 
 ## Hard-to-find parts

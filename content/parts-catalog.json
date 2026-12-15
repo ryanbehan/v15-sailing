@@ -112,6 +112,10 @@
       {
         "name": "West Coast Sailing – V15 Forestay",
         "url": "https://westcoastsailing.net/v15-forestay/"
+      },
+      {
+        "name": "Colie Sails – C420 / V15 Forestay",
+        "url": "https://coliesail.com/products/c420-v15-forestay"
       }
     ]
   },
@@ -140,6 +144,10 @@
       {
         "name": "West Coast Sailing – Masthead Sheave",
         "url": "https://westcoastsailing.net/masthead-sheave-1/"
+      },
+      {
+        "name": "Colie Sails – C420 / FJ / V15 Main Halyard Sheave",
+        "url": "https://coliesail.com/products/c420-fj-v15-main-halyard-sheave"
       }
     ]
   },
@@ -566,10 +574,6 @@
         "url": "https://westcoastsailing.net/vanguard-15-sailboat-dolly/"
       },
       {
-        "name": "The Dinghy Shop (Amityville, NY) – Dynamic Vanguard 15 Dolly",
-        "url": "https://www.dinghyshop.com/product/15019-1.html"
-      },
-      {
         "name": "Vela Sailing Supply – Dynamic Dollies Vanguard 15 (Type 3)",
         "url": "https://velasailingsupply.com/products/dynamic-dollies-vanguard-15-type-3"
       }
@@ -588,6 +592,66 @@
       {
         "name": "Vela Sailing Supply – Dynamic Dollies Vanguard 15 (Type 5)",
         "url": "https://velasailingsupply.com/products/dynamic-dollies-vanguard-15-type-5"
+      },
+      {
+        "name": "The Dinghy Shop (Amityville, NY) – Dynamic Vanguard 15 Dolly",
+        "url": "https://www.dinghyshop.com/product/15019-1.html"
+      },
+      {
+        "name": "Colie Sails – Vanguard 15 Dolly by Dynamic Dollies",
+        "url": "https://coliesail.com/products/vanguard-15-dolly-by-dynamic-dollies"
+      }
+    ]
+  },
+  {
+    "id": "sta-master-adjusters",
+    "name": "Sta-Master Shroud Adjusters",
+    "category": "Spars",
+    "description": "Calibrated shroud adjusters with readable, repeatable settings, used to change rig tension and rake. The Vela product pages do not mention the Vanguard 15; sailors commonly fit Sta-Masters with shorter shrouds, so confirm sizing and fit for your boat.",
+    "vendors": [
+      {
+        "name": "Vela Sailing Supply – STA/Master Calibrated Shroud Adjuster (3/32\" wire x 3/16\" pin)",
+        "url": "https://velasailingsupply.com/products/sta-master-calibrated-shroud-adjuster-3-32-wire-x-3-16-pin"
+      },
+      {
+        "name": "Vela Sailing Supply – STA/Master Calibrated Shroud Adjuster (1/8\" wire x 1/4\" pin)",
+        "url": "https://velasailingsupply.com/products/sta-master-calibrated-shroud-adjuster-1-8-wire-x-1-4-pin"
+      }
+    ]
+  },
+  {
+    "id": "boom-end-guard",
+    "name": "Boom End Guard",
+    "category": "Spars",
+    "description": "Black vinyl protective strip for the boom end that helps save the deck from scratches. Listed for the C420 and V15.",
+    "vendors": [
+      {
+        "name": "Colie Sails – C420 / V15 Boom End Guard",
+        "url": "https://coliesail.com/products/c420-v15-boom-end-guard"
+      }
+    ]
+  },
+  {
+    "id": "rudder-lift-stop",
+    "name": "Rudder Lift Stop",
+    "category": "Blades",
+    "description": "Stainless steel fitting that keeps the rudder locked to the transom. Listed as fitting the ILCA, 420 and Vanguard 15.",
+    "vendors": [
+      {
+        "name": "Colie Sails – Rudder Lift Stop",
+        "url": "https://coliesail.com/products/rudder-lift-stop"
+      }
+    ]
+  },
+  {
+    "id": "dolly-handle-fitting",
+    "name": "Dolly Handle Fitting",
+    "category": "Dollies & Trailers",
+    "description": "Handle bracket for C420 and V15 dollies (2 required per dolly).",
+    "vendors": [
+      {
+        "name": "Colie Sails – 420 Handle Fitting",
+        "url": "https://coliesail.com/products/420-handle-fitting"
       }
     ]
   }

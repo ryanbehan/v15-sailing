@@ -40,7 +40,7 @@
           "id": "colie-sails",
           "name": "Colie Sails",
           "url": "https://coliesail.com/products/v15-bottom-cover-colie-deluxe",
-          "description": "V15 covers, blade bag and mast sleeve made in Point Pleasant, NJ, plus shroud, masthead assembly and mainsheet retainer.",
+          "description": "V15 covers, blade bag and mast sleeve made in Point Pleasant, NJ, plus shroud, forestay, masthead assembly, masthead sheave, mainsheet retainer, boom end guard, rudder lift stop and a Dynamic Vanguard 15 dolly.",
           "links": [
             {
               "label": "Shroud",
@@ -53,6 +53,18 @@
             {
               "label": "Mainsheet retainer",
               "url": "https://coliesail.com/products/v15-mainsheet-hanger"
+            },
+            {
+              "label": "Forestay",
+              "url": "https://coliesail.com/products/c420-v15-forestay"
+            },
+            {
+              "label": "Main halyard sheave",
+              "url": "https://coliesail.com/products/c420-fj-v15-main-halyard-sheave"
+            },
+            {
+              "label": "Vanguard 15 dolly",
+              "url": "https://coliesail.com/products/vanguard-15-dolly-by-dynamic-dollies"
             }
           ]
         },
@@ -66,7 +78,7 @@
           "id": "vela-sailing-supply",
           "name": "Vela Sailing Supply",
           "url": "https://velasailingsupply.com/",
-          "description": "Hardware and dinghy parts retailer. Lists Dynamic Vanguard 15 dollies (Type 3 and Type 5). Confirm stock before ordering.",
+          "description": "Hardware and dinghy parts retailer. Lists Dynamic Vanguard 15 dollies (Type 3 and Type 5) and STA/Master calibrated shroud adjusters. Confirm stock before ordering.",
           "links": [
             {
               "label": "Dynamic V15 Type 3 dolly",
@@ -75,6 +87,14 @@
             {
               "label": "Type 5 dolly",
               "url": "https://velasailingsupply.com/products/dynamic-dollies-vanguard-15-type-5"
+            },
+            {
+              "label": "STA/Master shroud adjuster (3/32\" wire)",
+              "url": "https://velasailingsupply.com/products/sta-master-calibrated-shroud-adjuster-3-32-wire-x-3-16-pin"
+            },
+            {
+              "label": "STA/Master shroud adjuster (1/8\" wire)",
+              "url": "https://velasailingsupply.com/products/sta-master-calibrated-shroud-adjuster-1-8-wire-x-1-4-pin"
             }
           ]
         }
@@ -112,7 +132,7 @@
           "id": "dinghy-shop",
           "name": "The Dinghy Shop (Amityville, NY)",
           "url": "https://www.dinghyshop.com/product/15019-1.html",
-          "description": "Long Island dealer with a Dynamic Vanguard 15 dolly page. Also lists pre-owned boats."
+          "description": "Long Island dealer with a Dynamic Vanguard 15 dolly page (the double-tube model, part 15019-1). Also lists pre-owned boats."
         }
       ]
     },
