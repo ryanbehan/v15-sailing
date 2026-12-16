@@ -35,6 +35,14 @@ test('preview and non-indexable assets have HTTP indexing protection without cor
   }
 });
 
+test('the public homepage video supports a two-byte playback probe', async ({ request }) => {
+  const response = await siteRequest(request, '/media/crdc/v1/overhead.mp4', { Range: 'bytes=0-1' });
+  expect(response.status()).toBe(206);
+  expect(response.headers()['content-range']).toMatch(/^bytes 0-1\/\d+$/);
+  expect(await response.body()).toHaveLength(2);
+  expect(noindex(response)).toBe(true);
+});
+
 test('Accept negotiation honors quality and explicit opt-outs while keeping HTML the default', async ({ request }) => {
   for (const [accept, markdown] of [
     ['text/markdown', true],

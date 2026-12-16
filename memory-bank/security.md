@@ -1,5 +1,9 @@
 # Security and external dependencies
 
+## Homepage media
+
+The four silent clips and four poster images are public, same-origin assets. The full recording stays outside the repository and export. The homepage accepts only known clip names from the review query. The Worker limits range handling to the four small MP4s. This requires no new credentials, storage bindings or changes to the content security policy.
+
 ## Photo-attribution integrity
 
 Photo association is a publisher-reviewed content claim, not something inferred from a filename. The owner confirmed CRDC asset ownership; other uncertain archive locations remain explicitly unconfirmed. Event images are optional and require visible contextual captions. Browser regressions exercise actual exported attribution and prevent known cross-club reuse. No image files, credentials, external services, access controls or transport/security protections are changed by this content hotfix.

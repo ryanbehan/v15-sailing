@@ -16,6 +16,14 @@ This project deploys as a Cloudflare Worker serving static assets (`out/` via `w
 - `deployment/worker.js` permanently redirects HTTP and `www` to the HTTPS apex, preserving paths and query strings, then serves exported assets through the `ASSETS` binding. Preview hosts remain usable but return `X-Robots-Tag: noindex, follow`. Routes and sampled Worker logs/traces are declared in `wrangler.jsonc`.
 - Race Edition and the clubs verification update are source-controlled alongside the public routing configuration. Workers Builds deploys `main` to the shared Worker serving all three hostnames.
 
+### Daily homepage video
+
+The homepage selects one of four silent CRDC clips on load using the visitor's local date. An open tab keeps its clip. To review a particular shot, append `?hero=overhead`, `?hero=close-racing`, `?hero=fleet` or `?hero=pack` to the homepage URL. Visitors can pause and resume playback. Screens below 1024 px and browsers that request reduced motion or report data saving load a still poster only.
+
+After `make build` and `make serve-worker`, run `make test-hero` in another terminal with Google Chrome installed for H.264 playback. For a deployed site use `make test-hero WORKER_URL=https://v-15.org`. The tests check playback, stills, file sizes and byte ranges.
+
+The MP4s and WebP posters under `public/media/crdc/v1/` are immutable for a week. Use a new version directory for replacements and update the player, Worker range matcher, cache headers and browser tests together.
+
 ### Post-Deploy Smoke Tests
 - `.github/workflows/post-deploy-tests.yml` supports manual runs and the existing `netlify-post-deploy` repository-dispatch event. It uses Node 22 and Makefile targets for unit checks, browser/SEO checks against dev, and public HTTPS/HTTP edge checks. Run it after the intended release is deployed; this change does not configure a Cloudflare-to-GitHub webhook or claim that one is active.
 
@@ -53,7 +61,7 @@ Regatta photos are optional. Supply `image`, descriptive `imageAlt` and an accur
 
 Published section headings have stable IDs. Markdown versions include a section index pointing to the actual canonical HTML fragments, so readers can cite sections without guessing anchor names. Tests check unique headings across all published pages and verify fragment navigation at mobile and desktop widths.
 
-The homepage hero loads eagerly with high fetch priority. Below-fold fleet photos and Markdown images defer loading and decode asynchronously. Existing image crops, fixed-size layout boxes, and explicit logo dimensions are retained; this is not a claim that all historical image files have been recompressed or performance-scored.
+The homepage hero poster loads eagerly with high fetch priority. Below-fold fleet photos and Markdown images defer loading and decode asynchronously. Existing image crops, fixed-size layout boxes, and explicit logo dimensions are retained; this is not a claim that all historical image files have been recompressed or performance-scored.
 
 ## Agent-readable content
 

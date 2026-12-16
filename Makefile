@@ -5,7 +5,7 @@ WORKER_PROTOCOL ?= https
 WORKER_URL ?= $(WORKER_PROTOCOL)://127.0.0.1:$(WORKER_PORT)
 ROUTING_ARGS ?=
 
-.PHONY: install install-ci install-browser-ci dev build serve serve-worker test check test-smoke test-routing
+.PHONY: install install-ci install-browser-ci dev build serve serve-worker test check test-smoke test-routing test-hero
 
 install:
 	npm install
@@ -39,3 +39,6 @@ test-smoke:
 
 test-routing:
 	BASE_URL=$(WORKER_URL) npx playwright test tests/edge $(ROUTING_ARGS)
+
+test-hero:
+	BASE_URL=$(WORKER_URL) npx --no-install playwright test tests/playwright/hero.spec.js --output .wrangler/hero-tests

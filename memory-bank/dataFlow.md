@@ -1,5 +1,9 @@
 # Data flow
 
+## Daily homepage video
+
+The static homepage renders the Overhead poster. After hydration the visitor's local date or a recognized review link selects one of four poster and video pairs. The browser requests only the selected MP4 when screen size, motion and data preferences permit it. A playback error leaves the poster visible. The Worker serves the files through its existing assets binding and answers single byte-range requests for the four MP4s.
+
 ## Photo context
 
 Gallery source records contain confirmed CRDC attribution or explicit unconfirmed archive context. Regatta JSON includes an image only where its association is supported; the template requires imageCaption and renders imageAlt/caption alongside it. No generic fallback substitutes another club's image. The normal static export and agent generator carry these descriptions and caveats into both HTML and Markdown. Asset directory names are not independent evidence of a venue.

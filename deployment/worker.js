@@ -1,4 +1,5 @@
 import Negotiator from 'negotiator';
+import { serveHeroClip } from './hero-range.js';
 import { SITE_URL } from '../src/lib/seo.js';
 
 const siteHost = new URL(SITE_URL).hostname;
@@ -66,6 +67,10 @@ export default {
     }
     if (!publicHost || hiddenPath(url.pathname) || directMarkdown || url.pathname === '/llms.txt' || response.status >= 400) {
       headers.set('X-Robots-Tag', 'noindex, follow');
+    }
+    if (/^\/media\/crdc\/v1\/(overhead|close-racing|fleet|pack)\.mp4$/.test(url.pathname)
+        && response.status === 200 && headers.get('Content-Type')?.startsWith('video/mp4')) {
+      return serveHeroClip(request, response, headers);
     }
     return new Response(response.body, { status: response.status, statusText: response.statusText, headers });
   },

@@ -1,7 +1,7 @@
 import Seo from '../components/Seo';
+import VideoHero from '../components/VideoHero';
 import SectionHeading from '../components/SectionHeading';
 import Link from 'next/link';
-import { useEffect, useState } from 'react';
 import { getArticles } from '../lib/content';
 
 const sections = [
@@ -32,22 +32,7 @@ const sections = [
   },
 ];
 
-const HERO_IMAGES = [
-  { src: '/images/fleet53/fleet-lineup.jpg', alt: 'Vanguard 15 fleet lined up before a race' },
-  { src: '/images/crdc/fleet-upwind.jpg', alt: 'CRDC fleet hiking upwind at a mark rounding' },
-  { src: '/images/fleet53/fleet-start.jpg', alt: 'Vanguard 15 fleet spread across the start line' },
-  { src: '/images/crdc/crdc-fleet.jpg', alt: 'CRDC fleet sailing on the Connetquot River' },
-  { src: '/images/fleet53/bay-bridge-fleet.jpg', alt: 'Spinnakers flying on San Francisco Bay' },
-  { src: '/images/crdc/race-line.jpg', alt: 'Vanguard 15s racing on the Connetquot River' },
-  { src: '/images/crdc/river-racing.jpg', alt: 'CRDC fleet racing upwind on the Connetquot River' },
-];
-
 export default function Home({ articles }) {
-  const [hero, setHero] = useState(HERO_IMAGES[0]);
-  useEffect(() => {
-    const dayOfYear = Math.floor((Date.now() - new Date(new Date().getFullYear(), 0, 0)) / 86400000);
-    setHero(HERO_IMAGES[dayOfYear % HERO_IMAGES.length]);
-  }, []);
   return (
     <>
       <Seo
@@ -57,14 +42,7 @@ export default function Home({ articles }) {
       />
       <div className="bg-ink text-white">
         <section className="relative overflow-hidden border-b-4 border-signal">
-          <img
-            src={hero.src}
-            alt={hero.alt}
-            fetchpriority="high"
-            loading="eager"
-            decoding="async"
-            className="absolute inset-0 w-full h-full object-cover object-center"
-          />
+          <VideoHero />
           <div className="absolute inset-0 race-hero-shade" />
           <div className="relative z-10 max-w-6xl mx-auto px-6 pt-24 pb-16 md:pt-32 md:pb-24">
             <div className="flex items-center gap-3 text-signal text-xs font-mono tracking-[0.3em] uppercase mb-6">

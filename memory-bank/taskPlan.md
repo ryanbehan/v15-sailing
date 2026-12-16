@@ -1,5 +1,11 @@
 # Task Plan for Vanguard 15 Sailing Website Project
 
+## 2026-12-16 — Daily homepage video
+
+- Retain the four shots from the isolated review. Extend Overhead to 11.8 seconds, Close Racing to 9.2 seconds and Pack to 12.0 seconds. Keep Fleet at 4.4 seconds because the source cuts to another scene.
+- The static export, unit tests, local Worker checks and Cloudflare preview playback passed. WebKit resumed playback across all four loop points.
+- Release through Workers Builds on `main`. Verify the deployed clips, daily rotation, poster fallbacks, redirects and indexing on the live hosts.
+
 ## Photo-attribution hotfix — authorized for production
 
 - User identified gallery/regatta misattribution and explicitly requested correction and production push. Audited all24 unique photos used across both pages visually. All14 CRDC gallery photos remain explicitly at CRDC; class/scene descriptions are neutral where not established. The uncertain upwind-crew photo and two other unconfirmed archive photos are no longer presented as Fleet53; four misleading/non-V15 archive illustrations are omitted. Legacy asset URLs remain intact; directory names do not establish provenance except for the user's explicit CRDC confirmation.
