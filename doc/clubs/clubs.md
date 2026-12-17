@@ -14,10 +14,10 @@ Connect with the V15 community at these clubs and fleets. All of these are real 
 *   **Website:** [crdc.v-15.org](https://crdc.v-15.org) — home of the CRDC Frostbite Series
 *   **Facebook:** [CRDC Facebook Group](https://www.facebook.com/groups/connetquotriverdinghyclub)
 
-<div class="grid grid-cols-3 gap-2 my-2">
-  <img src="/images/crdc/river-racing.jpg" alt="V15s racing on the Connetquot River" class="rounded w-full h-24 object-cover" />
-  <img src="/images/crdc/crdc-fleet.jpg" alt="CRDC fleet sailing on the Connetquot River" class="rounded w-full h-24 object-cover" />
-  <img src="/images/crdc/snowy-boatyard.jpg" alt="Snowy CRDC boatyard" class="rounded w-full h-24 object-cover" />
+<div class="not-prose grid grid-cols-1 sm:grid-cols-3 gap-3 my-3 items-start">
+  <img src="/images/crdc/river-racing.jpg" alt="V15s racing on the Connetquot River" class="rounded-lg w-full h-auto" />
+  <img src="/images/crdc/crdc-fleet.jpg" alt="CRDC fleet sailing on the Connetquot River" class="rounded-lg w-full h-auto" />
+  <img src="/images/crdc/snowy-boatyard.jpg" alt="Snowy CRDC boatyard" class="rounded-lg w-full h-auto" />
 </div>
 
 ### Larchmont Yacht Club
@@ -40,10 +40,10 @@ Connect with the V15 community at these clubs and fleets. All of these are real 
 *   **Contact:** Todd Curesky, V15 fleet captain — todd.curesky@gmail.com
 *   **Racing:** Wednesday evenings (V15 racing has started in June in recent years), plus Sunday afternoon frostbite in the fall.
 
-<div class="grid grid-cols-3 gap-2 my-2">
-  <img src="/images/cycop/cycop-racing-1.jpg" alt="CYCOP Vanguard 15s sailing on the Delaware River" class="rounded w-full h-24 object-cover" />
-  <img src="/images/cycop/cycop-racing-2.jpg" alt="Two sailors aboard a CYCOP Vanguard 15 near the club docks" class="rounded w-full h-24 object-cover" />
-  <img src="/images/cycop/cycop-racing-3.jpg" alt="CYCOP Vanguard 15s rounding a mark beside the committee boat" class="rounded w-full h-24 object-cover" />
+<div class="not-prose grid grid-cols-1 sm:grid-cols-3 gap-3 my-3 items-start">
+  <img src="/images/cycop/cycop-racing-1.jpg" alt="CYCOP Vanguard 15s sailing on the Delaware River" class="rounded-lg w-full h-auto" />
+  <img src="/images/cycop/cycop-racing-2.jpg" alt="Two sailors aboard a CYCOP Vanguard 15 near the club docks" class="rounded-lg w-full h-auto" />
+  <img src="/images/cycop/cycop-racing-3.jpg" alt="CYCOP Vanguard 15s rounding a mark beside the committee boat" class="rounded-lg w-full h-auto" />
 </div>
 
 <p class="text-xs opacity-70">Photos: Corinthian Yacht Club of Philadelphia.</p>
