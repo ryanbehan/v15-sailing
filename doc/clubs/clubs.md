@@ -31,6 +31,23 @@ Connect with the V15 community at these clubs and fleets. All of these are real 
 *   **Website:** [wiannoyc.com](https://www.wiannoyc.com)
 *   **Contact:** wianno.yc@gmail.com
 
+### Corinthian Yacht Club of Philadelphia
+*   **Status:** Active — 7 active Vanguard 15s and open to new sailors.
+*   **Location:** Essington, PA
+*   **Website:** [cycop.com](https://cycop.com)
+*   **Facebook:** [Corinthian Yacht Club of Philadelphia](https://www.facebook.com/CorinthianYachtClubofPhiladelphia/)
+*   **Instagram:** [@corinthian_yacht_club_of_phila](https://www.instagram.com/corinthian_yacht_club_of_phila/)
+*   **Contact:** Todd Curesky, V15 fleet captain — todd.curesky@gmail.com
+*   **Racing:** Wednesday evenings (V15 racing has started in June in recent years), plus Sunday afternoon frostbite in the fall.
+
+<div class="grid grid-cols-3 gap-2 my-2">
+  <img src="/images/cycop/cycop-racing-1.jpg" alt="CYCOP Vanguard 15s sailing on the Delaware River" class="rounded w-full h-24 object-cover" />
+  <img src="/images/cycop/cycop-racing-2.jpg" alt="Two sailors aboard a CYCOP Vanguard 15 near the club docks" class="rounded w-full h-24 object-cover" />
+  <img src="/images/cycop/cycop-racing-3.jpg" alt="CYCOP Vanguard 15s rounding a mark beside the committee boat" class="rounded w-full h-24 object-cover" />
+</div>
+
+<p class="text-xs opacity-70">Photos: Corinthian Yacht Club of Philadelphia.</p>
+
 ## Midwest & South
 ### Chicago Corinthian Yacht Club — Fleet 67
 *   **Status:** Active — the club's 2026 race program includes V15 Thursday night racing plus spring and fall frostbite series.
